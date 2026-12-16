@@ -1,0 +1,4 @@
+feedparser>=6.0
+requests>=2.31
+openai>=1.30
+PyYAML>=6.0
