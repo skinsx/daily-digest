@@ -54,5 +54,61 @@
     "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Mathocalypse Tracker",
+    "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "link": "https://www.pi.website/blog/pi1",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "link": "https://github.com/FedNazar/KittenRed",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "link": "https://lukstei.com/dsh-plugins/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "link": "https://blog.magnolia-ca.eu/hello/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "link": "https://whiteboard.build/",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
