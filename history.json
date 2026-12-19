@@ -110,5 +110,61 @@
     "link": "https://whiteboard.build/",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Ask HN: How can one help improve open models?",
+    "link": "https://news.ycombinator.com/item?id=50960937",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Muse Video 2",
+    "link": "https://dev.meta.ai/models/muse-video",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "link": "https://arxiv.org/abs/2612.14168",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "link": "https://arxiv.org/abs/2612.28930",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Immich v4.0",
+    "link": "https://immich.app/blog/v4.0.0-release",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "link": "https://portwatch-vi.xyz/",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
