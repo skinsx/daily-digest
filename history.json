@@ -166,5 +166,61 @@
     "link": "https://portwatch-vi.xyz/",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "link": "https://www.daniellitt.com/research-preview/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "link": "https://mrbruh.com/zoom/#exploitation",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "SSHush – a policy-aware SSH agent",
+    "link": "https://sshu.sh/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
