@@ -222,5 +222,61 @@
     "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "MIT IAP 2027",
+    "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
