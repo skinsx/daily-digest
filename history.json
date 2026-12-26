@@ -502,5 +502,61 @@
     "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+    "link": "https://mindstalk.net/vinge/vinge-sing.html",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Dolphin Progress Release 2612",
+    "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Bash is the only tool a coding agent needs",
+    "link": "https://ytimesy.com/blog/bash-only",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hardening Neural Networks for Space",
+    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Evil Attractor States in LLMs",
+    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "150 Years of the Telephone",
+    "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
