@@ -782,5 +782,61 @@
     "link": "https://news.ycombinator.com/item?id=51109767",
     "source": "Hacker News",
     "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Request Your Claude Data",
+    "link": "https://declauding.org/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "We live in a poorly written sci-fi movie",
+    "link": "https://galshaya.com/sci-fi",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Computer, Please",
+    "link": "https://computerplease.dev/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "How to install Anubis on SteamOS",
+    "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Running Windows NT on a PlayStation 2",
+    "link": "https://rgsilva.com/blog/ps2-nt/",
+    "source": "Hacker News",
+    "why": ""
+  },
+  {
+    "date": "2026-12-31",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "source": "Hacker News",
+    "why": ""
   }
 ]
